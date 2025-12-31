@@ -1,0 +1,117 @@
+{
+  "sample_resumes": [
+    {
+      "name": "John Smith",
+      "email": "john.smith@email.com",
+      "phone": "+1-555-123-4567",
+      "summary": "Senior Software Engineer with 6 years of experience in Python, JavaScript, and cloud technologies. Passionate about building scalable systems and mentoring junior developers.",
+      "education": [
+        {
+          "degree": "Bachelor of Science in Computer Science",
+          "institution": "Stanford University",
+          "year": "2018"
+        }
+      ],
+      "experience": [
+        {
+          "title": "Senior Software Engineer",
+          "company": "Tech Corp",
+          "duration": "2021 - Present",
+          "responsibilities": [
+            "Led development of microservices architecture using Python and FastAPI",
+            "Implemented CI/CD pipelines with GitHub Actions and Docker",
+            "Mentored team of 4 junior developers",
+            "Reduced API latency by 40% through optimization"
+          ]
+        },
+        {
+          "title": "Software Engineer",
+          "company": "StartupXYZ",
+          "duration": "2018 - 2021",
+          "responsibilities": [
+            "Built RESTful APIs using Django and PostgreSQL",
+            "Developed frontend features with React and TypeScript",
+            "Deployed applications on AWS (EC2, S3, Lambda)"
+          ]
+        }
+      ],
+      "skills": [
+        "Python", "JavaScript", "TypeScript", "React", "Django", "FastAPI",
+        "PostgreSQL", "MongoDB", "Docker", "Kubernetes", "AWS", "Git",
+        "CI/CD", "Microservices", "REST APIs", "Agile", "Team Leadership"
+      ],
+      "certifications": [
+        "AWS Certified Solutions Architect - Associate",
+        "Google Cloud Professional Developer"
+      ]
+    },
+    {
+      "name": "Sarah Johnson",
+      "email": "sarah.j@email.com",
+      "phone": "+1-555-987-6543",
+      "summary": "Data Scientist with 4 years of experience in machine learning and analytics. Skilled in Python, TensorFlow, and building data pipelines.",
+      "education": [
+        {
+          "degree": "Master of Science in Data Science",
+          "institution": "MIT",
+          "year": "2020"
+        },
+        {
+          "degree": "Bachelor of Science in Mathematics",
+          "institution": "UC Berkeley",
+          "year": "2018"
+        }
+      ],
+      "experience": [
+        {
+          "title": "Data Scientist",
+          "company": "AI Solutions Inc",
+          "duration": "2020 - Present",
+          "responsibilities": [
+            "Developed ML models for customer churn prediction",
+            "Built data pipelines using Apache Spark and Airflow",
+            "Created dashboards with Tableau and Power BI",
+            "Improved model accuracy by 25% using feature engineering"
+          ]
+        }
+      ],
+      "skills": [
+        "Python", "R", "TensorFlow", "PyTorch", "Scikit-learn", "Pandas",
+        "NumPy", "SQL", "Apache Spark", "Airflow", "Tableau", "Power BI",
+        "Machine Learning", "Deep Learning", "NLP", "Statistics"
+      ],
+      "certifications": [
+        "Google Cloud Professional Machine Learning Engineer"
+      ]
+    }
+  ],
+  "sample_job_descriptions": [
+    {
+      "title": "Senior Software Engineer",
+      "department": "Engineering",
+      "description": "We are looking for a Senior Software Engineer to join our team.\n\nResponsibilities:\n- Design and implement scalable backend services\n- Lead technical discussions and code reviews\n- Mentor junior team members\n- Collaborate with product and design teams\n\nRequired Skills:\n- 5+ years of experience in software development\n- Strong proficiency in Python\n- Experience with FastAPI or Django\n- Knowledge of PostgreSQL and MongoDB\n- Experience with Docker and Kubernetes\n- Understanding of microservices architecture\n\nPreferred Skills:\n- Experience with AWS or GCP\n- Knowledge of CI/CD pipelines\n- Experience with React or Vue\n- Familiarity with Agile methodologies\n\nEducation:\n- Bachelor's degree in Computer Science or related field\n\nBenefits:\n- Competitive salary\n- Remote work options\n- Health insurance\n- Professional development budget"
+    },
+    {
+      "title": "Machine Learning Engineer",
+      "department": "AI/ML",
+      "description": "Join our AI team as a Machine Learning Engineer.\n\nWhat you'll do:\n- Develop and deploy ML models to production\n- Build and maintain data pipelines\n- Collaborate with data scientists on model optimization\n- Implement MLOps best practices\n\nMust have:\n- 3+ years of experience in ML engineering\n- Strong Python programming skills\n- Experience with TensorFlow or PyTorch\n- Knowledge of MLOps tools (MLflow, Kubeflow)\n- Experience with cloud platforms (AWS, GCP)\n- Understanding of deep learning architectures\n\nNice to have:\n- Experience with NLP or Computer Vision\n- Knowledge of distributed computing\n- PhD in relevant field\n\nRequirements:\n- Master's degree in Computer Science, Data Science, or related field"
+    }
+  ],
+  "sample_faq": [
+    {
+      "topic": "hiring_process",
+      "question": "What is the interview timeline?",
+      "answer": "Our interview process typically takes 2-3 weeks. It includes an initial HR screening call, technical interview, team culture fit interview, and final round with the hiring manager."
+    },
+    {
+      "topic": "role_expectations",
+      "question": "What are the working hours?",
+      "answer": "We offer flexible working hours with core hours from 10 AM to 4 PM. Most team members work 40 hours per week."
+    },
+    {
+      "topic": "company_policies",
+      "question": "What is the remote work policy?",
+      "answer": "We offer hybrid work arrangements. Employees can work from home 2-3 days per week, with team collaboration days in the office."
+    }
+  ]
+}

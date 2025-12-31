@@ -1,0 +1,122 @@
+[
+  {
+    "topic": "hiring_process",
+    "question": "What are the stages of the hiring process?",
+    "answer": "Our hiring process typically consists of: 1) Application Review (1-2 days), 2) HR Screening Call (20-30 min), 3) Technical Interview (60 min), 4) Team Culture Fit Interview (45 min), 5) Final Interview with Hiring Manager (30-45 min), 6) Offer Discussion. The timeline varies by role but usually takes 2-4 weeks."
+  },
+  {
+    "topic": "hiring_process",
+    "question": "How long does the hiring process take?",
+    "answer": "The typical hiring process takes 2-4 weeks from initial application to offer. This includes resume screening (1-2 days), HR call (within 1 week), technical interviews (1-2 weeks), and final decision (2-3 days). We try to keep candidates informed throughout the process."
+  },
+  {
+    "topic": "hiring_process",
+    "question": "Who will I be interviewing with?",
+    "answer": "You will interview with several team members: an HR representative for initial screening, a senior engineer or hiring manager for technical assessment, potential team members for culture fit, and finally the department head or hiring manager for the final round."
+  },
+  {
+    "topic": "interview_rounds",
+    "question": "What should I expect in the technical interview?",
+    "answer": "The technical interview typically includes: 1) Coding exercises or live coding session (if applicable), 2) System design discussions (for senior roles), 3) Questions about your past projects and technical decisions, 4) Problem-solving scenarios. We recommend reviewing fundamentals and practicing coding problems beforehand."
+  },
+  {
+    "topic": "interview_rounds",
+    "question": "How many interview rounds are there?",
+    "answer": "Most positions have 3-4 interview rounds: 1) HR Screening (20-30 min phone/video call), 2) Technical Round (45-60 min), 3) Team/Culture Fit (45 min), 4) Final Round with Hiring Manager (30-45 min). Some specialized roles may have additional rounds."
+  },
+  {
+    "topic": "interview_rounds",
+    "question": "What is the HR screening call about?",
+    "answer": "The HR screening call is typically 20-30 minutes and covers: your background and experience, motivation for applying to this role, availability and notice period from current role, salary expectations (if comfortable sharing), and any questions you have about the company and position."
+  },
+  {
+    "topic": "interview_rounds",
+    "question": "Will there be a coding test?",
+    "answer": "For technical roles, we typically include a coding assessment as part of the interview process. This may be a take-home assignment (2-4 hours) or a live coding session during the technical interview. We evaluate problem-solving approach, code quality, and communication."
+  },
+  {
+    "topic": "role_expectations",
+    "question": "What are the typical work hours?",
+    "answer": "We maintain flexible working hours with core hours from 10 AM to 4 PM in your local timezone. The standard work week is 40 hours. We believe in work-life balance and don't expect regular overtime, though occasional project deadlines may require flexibility."
+  },
+  {
+    "topic": "role_expectations",
+    "question": "Is remote work available?",
+    "answer": "We offer flexible work arrangements including fully remote, hybrid, and in-office options depending on the role and team requirements. Many of our teams operate in a hybrid model with 2-3 days in office. Your recruiter can provide specific details for your position."
+  },
+  {
+    "topic": "role_expectations",
+    "question": "What is the onboarding process like?",
+    "answer": "Our onboarding program spans the first 90 days and includes: Day 1 orientation and welcome session, IT setup and tool access, team introductions and buddy assignment, role-specific training sessions, regular 1:1s with your manager, and milestone check-ins at 30, 60, and 90 days."
+  },
+  {
+    "topic": "role_expectations",
+    "question": "What tools and technologies do you use?",
+    "answer": "Our tech stack varies by team, but commonly includes: collaboration tools (Slack, Notion, Jira), development tools (GitHub, VS Code), cloud platforms (AWS, GCP), and various language-specific frameworks. Specific tools for your role will be discussed during the technical interview."
+  },
+  {
+    "topic": "company_policies",
+    "question": "What benefits does the company offer?",
+    "answer": "We offer comprehensive benefits including: health, dental, and vision insurance, 401(k) with company match, generous PTO policy, parental leave, professional development budget ($2,000/year), wellness programs, and various perks. Specific details are shared during the offer stage."
+  },
+  {
+    "topic": "company_policies",
+    "question": "What is the company culture like?",
+    "answer": "We foster a collaborative, inclusive, and innovative culture. We value transparency, continuous learning, psychological safety, and work-life balance. Teams are empowered to make decisions, and we encourage open communication across all levels of the organization."
+  },
+  {
+    "topic": "company_policies",
+    "question": "Does the company support professional development?",
+    "answer": "Yes! We're committed to employee growth. We provide: annual learning budget for courses and certifications, conference attendance sponsorship, internal training programs and workshops, mentorship opportunities, and clear career growth pathways with regular promotion cycles."
+  },
+  {
+    "topic": "company_policies",
+    "question": "What is the PTO policy?",
+    "answer": "We offer a generous PTO policy that includes: flexible vacation time (minimum 15 days recommended), sick leave as needed, paid holidays, and additional personal days. We encourage employees to take time off to recharge and maintain work-life balance."
+  },
+  {
+    "topic": "next_steps",
+    "question": "What happens after my interview?",
+    "answer": "After your interview, the hiring team reviews all feedback within 2-3 business days. You'll hear from your recruiter about next steps, whether that's scheduling another round, proceeding to an offer discussion, or receiving feedback on your application."
+  },
+  {
+    "topic": "next_steps",
+    "question": "How will I be contacted about the decision?",
+    "answer": "Your recruiter will contact you via email or phone with the decision. If you're selected, we'll schedule a call to discuss the offer details. If not, we aim to provide constructive feedback when possible to help you in future applications."
+  },
+  {
+    "topic": "next_steps",
+    "question": "Can I get feedback if I'm not selected?",
+    "answer": "We try to provide constructive feedback to candidates who reach the interview stage. While we cannot always share detailed feedback due to time constraints, your recruiter can often share general areas for improvement."
+  },
+  {
+    "topic": "preparation",
+    "question": "How should I prepare for my interview?",
+    "answer": "To prepare effectively: 1) Research the company, products, and recent news, 2) Review the job description and match your experience, 3) Prepare examples using the STAR method (Situation, Task, Action, Result), 4) Practice technical skills if applicable, 5) Prepare thoughtful questions to ask the interviewers."
+  },
+  {
+    "topic": "preparation",
+    "question": "What should I wear to the interview?",
+    "answer": "We recommend business casual attire for most interviews. For technical roles, smart casual is perfectly acceptable. For leadership or client-facing positions, business professional may be more appropriate. When in doubt, ask your recruiter for guidance."
+  },
+  {
+    "topic": "preparation",
+    "question": "Should I bring anything to the interview?",
+    "answer": "For in-person interviews, bring: copies of your resume, a notebook and pen, identification, and any portfolio or work samples if relevant. For virtual interviews, ensure you have a quiet space, good internet connection, and working camera/microphone."
+  },
+  {
+    "topic": "logistics",
+    "question": "Where is the office located?",
+    "answer": "Our main offices are located in major tech hubs. The specific office location for your role will be shared by your recruiter. For remote positions, you can work from anywhere within our operating regions."
+  },
+  {
+    "topic": "logistics",
+    "question": "Will travel be required?",
+    "answer": "Travel requirements vary by role. Most positions require minimal travel (0-10%), primarily for team offsites or conferences. Sales and customer-facing roles may have higher travel requirements. Specific expectations are outlined in the job description."
+  },
+  {
+    "topic": "logistics",
+    "question": "What is the notice period expectation?",
+    "answer": "We understand that candidates typically need to give notice to their current employer. Standard notice periods of 2-4 weeks are expected. If you have a longer notice period, please let your recruiter know so we can plan accordingly."
+  }
+]

@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.venv/
+ENV/
+
+# Node
+node_modules/
+.npm
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Model checkpoints (too large for git)
+*.safetensors
+*.pt
+*.pth
+*.bin
+checkpoints/
+backend/checkpoints/
+backend/backend/
+
+# Vite
+.vite/
+
+# Build outputs
+dist/
+build/
+
+# Environment
+.env
+.env.local
